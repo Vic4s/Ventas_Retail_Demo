@@ -1,5 +1,40 @@
+# Virtual environments
 .venv/
+venv/
+env/
+
+# Python
 __pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter Notebook
 .ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data directories
 data/interm/
 data/clean/
+data/processed/
+*.csv
+*.parquet
+
+# Chrome/Selenium
+chromedriver
+geckodriver
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Downloaded files
+*.deb
